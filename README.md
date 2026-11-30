@@ -23,9 +23,9 @@
   <img src="assets/headings/about-light.svg" alt="About Me" height="30">
 </picture></h2> 
 
-Hey, I'm [Brian Kerio](https://www.briankerio.com), am a Machine Learning Engineer interested in Artificial Intelligence and Product architecture, Attempting to build very useful Technology.
+I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who builds LLMs from first principles, fine-tunes open models, and turns them into products people actually use, across payments, IoT and agriculture.
 
-If you're interested in creating excellent products, training cutting-edge models, or building at-scale infrastructure, feel free to reach out.
+Building something ambitious? Let's talk.
 
 
 <br>
