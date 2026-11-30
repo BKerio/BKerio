@@ -1,7 +1,20 @@
-<h1 align="center">Hi 👋 I'm Brian Kerio.</h1> 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" alt="Brian Kerio, Machine Learning Engineer" width="100%">
+  </picture>
+</p>
 
 <p align="center">
-  Machine Learning Engineer at <a href="https://www.millenium.co.ke/">Millenium Solutions E.A Ltd</a> and Co-Founder at <a href="https://www.cognisync.co.ke/"> Cognisync Solutions.</a><br>
+  Machine Learning Engineer at <a href="https://www.millenium.co.ke/">Millenium Solutions E.A Ltd</a> &nbsp;·&nbsp; Co-Founder at <a href="https://www.cognisync.co.ke/">Cognisync Solutions</a>
+</p>
+
+<p align="center">
+  <a href="https://briankerio.com"><img src="https://img.shields.io/badge/briankerio.com-black?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://linkedin.com/in/BrianKerio"><img src="https://img.shields.io/badge/LinkedIn-black?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/@realbrianKerio"><img src="https://img.shields.io/badge/@realbrianKerio-black?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="mailto:briankerio47@gmail.com"><img src="https://img.shields.io/badge/Email-black?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <h2><picture>

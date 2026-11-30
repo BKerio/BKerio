@@ -1,0 +1,73 @@
+<svg width="1000" height="240" viewBox="0 0 1000 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brian Kerio, Machine Learning Engineer">
+  <style>
+    text { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .eyebrow { fill: #58a6ff; font-size: 15px; font-weight: 700; letter-spacing: 4px; }
+    .name { fill: #f5f5f5; font-size: 76px; font-weight: 700; letter-spacing: -2px; }
+    .t { fill: #8b949e; font-size: 22px; opacity: 0; animation: cycle 9s infinite; }
+    .e { stroke: #6e7681; stroke-width: 1; opacity: .35; }
+    .s { stroke: #58a6ff; stroke-width: 2; stroke-dasharray: 14 200; stroke-dashoffset: 214; animation: flow 3s linear infinite; }
+    .n { fill: #f5f5f5; animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes cycle { 0% { opacity: 0; } 5%, 30% { opacity: 1; } 35%, 100% { opacity: 0; } }
+    @keyframes flow { to { stroke-dashoffset: 0; } }
+    @keyframes pulse { 0%, 100% { fill: #f5f5f5; transform: scale(1); } 50% { fill: #58a6ff; transform: scale(1.25); } }
+    @media (prefers-reduced-motion: reduce) { .t, .s, .n { animation: none; } .t:first-of-type { opacity: 1; } .s { display: none; } }
+  </style>
+  <text x="42" y="68" class="eyebrow">MACHINE LEARNING ENGINEER</text>
+  <text x="36" y="146" class="name">Brian Kerio.</text>
+  <text x="40" y="196" class="t" style="animation-delay:0s">Training cutting-edge models.</text>
+  <text x="40" y="196" class="t" style="animation-delay:3s">Building LLMs from first principles.</text>
+  <text x="40" y="196" class="t" style="animation-delay:6s">Shipping machine learning to the edge with IoT.</text>
+  <g>
+    <line x1="720" y1="70" x2="820" y2="50" class="e"/>
+  <line x1="720" y1="70" x2="820" y2="50" class="s" style="animation-delay:0.00s"/>
+  <line x1="720" y1="70" x2="820" y2="100" class="e"/>
+  <line x1="720" y1="70" x2="820" y2="100" class="s" style="animation-delay:0.37s"/>
+  <line x1="720" y1="70" x2="820" y2="140" class="e"/>
+  <line x1="720" y1="70" x2="820" y2="140" class="s" style="animation-delay:0.74s"/>
+  <line x1="720" y1="70" x2="820" y2="190" class="e"/>
+  <line x1="720" y1="70" x2="820" y2="190" class="s" style="animation-delay:1.11s"/>
+  <line x1="720" y1="120" x2="820" y2="50" class="e"/>
+  <line x1="720" y1="120" x2="820" y2="50" class="s" style="animation-delay:1.48s"/>
+  <line x1="720" y1="120" x2="820" y2="100" class="e"/>
+  <line x1="720" y1="120" x2="820" y2="100" class="s" style="animation-delay:1.85s"/>
+  <line x1="720" y1="120" x2="820" y2="140" class="e"/>
+  <line x1="720" y1="120" x2="820" y2="140" class="s" style="animation-delay:2.22s"/>
+  <line x1="720" y1="120" x2="820" y2="190" class="e"/>
+  <line x1="720" y1="120" x2="820" y2="190" class="s" style="animation-delay:2.59s"/>
+  <line x1="720" y1="170" x2="820" y2="50" class="e"/>
+  <line x1="720" y1="170" x2="820" y2="50" class="s" style="animation-delay:2.96s"/>
+  <line x1="720" y1="170" x2="820" y2="100" class="e"/>
+  <line x1="720" y1="170" x2="820" y2="100" class="s" style="animation-delay:0.33s"/>
+  <line x1="720" y1="170" x2="820" y2="140" class="e"/>
+  <line x1="720" y1="170" x2="820" y2="140" class="s" style="animation-delay:0.70s"/>
+  <line x1="720" y1="170" x2="820" y2="190" class="e"/>
+  <line x1="720" y1="170" x2="820" y2="190" class="s" style="animation-delay:1.07s"/>
+  <line x1="820" y1="50" x2="920" y2="95" class="e"/>
+  <line x1="820" y1="50" x2="920" y2="95" class="s" style="animation-delay:1.44s"/>
+  <line x1="820" y1="50" x2="920" y2="145" class="e"/>
+  <line x1="820" y1="50" x2="920" y2="145" class="s" style="animation-delay:1.81s"/>
+  <line x1="820" y1="100" x2="920" y2="95" class="e"/>
+  <line x1="820" y1="100" x2="920" y2="95" class="s" style="animation-delay:2.18s"/>
+  <line x1="820" y1="100" x2="920" y2="145" class="e"/>
+  <line x1="820" y1="100" x2="920" y2="145" class="s" style="animation-delay:2.55s"/>
+  <line x1="820" y1="140" x2="920" y2="95" class="e"/>
+  <line x1="820" y1="140" x2="920" y2="95" class="s" style="animation-delay:2.92s"/>
+  <line x1="820" y1="140" x2="920" y2="145" class="e"/>
+  <line x1="820" y1="140" x2="920" y2="145" class="s" style="animation-delay:0.29s"/>
+  <line x1="820" y1="190" x2="920" y2="95" class="e"/>
+  <line x1="820" y1="190" x2="920" y2="95" class="s" style="animation-delay:0.66s"/>
+  <line x1="820" y1="190" x2="920" y2="145" class="e"/>
+  <line x1="820" y1="190" x2="920" y2="145" class="s" style="animation-delay:1.03s"/>
+  </g>
+  <g>
+    <circle cx="720" cy="70" r="7" class="n" style="animation-delay:0.0s"/>
+  <circle cx="720" cy="120" r="7" class="n" style="animation-delay:0.3s"/>
+  <circle cx="720" cy="170" r="7" class="n" style="animation-delay:0.6s"/>
+  <circle cx="820" cy="50" r="7" class="n" style="animation-delay:0.9s"/>
+  <circle cx="820" cy="100" r="7" class="n" style="animation-delay:1.2s"/>
+  <circle cx="820" cy="140" r="7" class="n" style="animation-delay:1.5s"/>
+  <circle cx="820" cy="190" r="7" class="n" style="animation-delay:1.8s"/>
+  <circle cx="920" cy="95" r="7" class="n" style="animation-delay:2.1s"/>
+  <circle cx="920" cy="145" r="7" class="n" style="animation-delay:2.4s"/>
+  </g>
+</svg>
