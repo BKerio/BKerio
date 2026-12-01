@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Machine Learning Engineer at <a href="https://www.millenium.co.ke/">Millenium Solutions E.A Ltd</a> &nbsp;·&nbsp; Co-Founder at <a href="https://www.cognisync.co.ke/">Cognisync Solutions</a>
+  Machine Learning Engineer at <a href="https://www.millenium.co.ke/">Millenium Solutions E.A Ltd</a> &nbsp;·&nbsp; Co-Founder at <a href="https://www.cognisync.co.ke/">Cognisync Solutions</a> alongside <a href="https://github.com/Jay254">Jay Yegon</a>, a US-based Machine Learning Engineer
 </p>
 
 <p align="center">

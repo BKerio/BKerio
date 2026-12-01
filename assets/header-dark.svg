@@ -4,46 +4,43 @@
     .id { fill: #8b949e; font: 14px 'SF Mono', Menlo, Consolas, monospace; }
     .cap { fill: #8b949e; font: 600 15px 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing: 5px; }
     .tok { animation: in .35s ease-out backwards; }
-    .cur { fill: #f5f5f5; animation: blink 1.1s steps(1) infinite; }
     @keyframes in { from { opacity: 0; transform: translateY(8px); } }
-    @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .tok, .cur { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .tok { animation: none; } }
   </style>
   <g class="tok" style="animation-delay:0.25s">
-    <rect x="130.0" y="40" width="76" height="78" rx="6" fill="#ffd8a8" fill-opacity="0.28"/>
-    <text x="137.0" y="97" class="tk" textLength="62" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hi</text>
-    <text x="168.0" y="146" class="id" text-anchor="middle">12194</text>
+    <rect x="141.0" y="40" width="76" height="78" rx="6" fill="#ffd8a8" fill-opacity="0.28"/>
+    <text x="148.0" y="97" class="tk" textLength="62" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Hi</text>
+    <text x="179.0" y="146" class="id" text-anchor="middle">12194</text>
   </g>
   <g class="tok" style="animation-delay:0.47s">
-    <rect x="206.0" y="40" width="45" height="78" rx="6" fill="#c3fae8" fill-opacity="0.28"/>
-    <text x="213.0" y="97" class="tk" textLength="31" lengthAdjust="spacingAndGlyphs" xml:space="preserve">,</text>
-    <text x="228.5" y="146" class="id" text-anchor="middle">11</text>
+    <rect x="217.0" y="40" width="45" height="78" rx="6" fill="#c3fae8" fill-opacity="0.28"/>
+    <text x="224.0" y="97" class="tk" textLength="31" lengthAdjust="spacingAndGlyphs" xml:space="preserve">,</text>
+    <text x="239.5" y="146" class="id" text-anchor="middle">11</text>
   </g>
   <g class="tok" style="animation-delay:0.69s">
-    <rect x="251.0" y="40" width="138" height="78" rx="6" fill="#d0bfff" fill-opacity="0.28"/>
-    <text x="258.0" y="97" class="tk" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> I&#8217;m</text>
-    <text x="320.0" y="146" class="id" text-anchor="middle">5477</text>
+    <rect x="262.0" y="40" width="138" height="78" rx="6" fill="#d0bfff" fill-opacity="0.28"/>
+    <text x="269.0" y="97" class="tk" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> I&#8217;m</text>
+    <text x="331.0" y="146" class="id" text-anchor="middle">5477</text>
   </g>
   <g class="tok" style="animation-delay:0.91s">
-    <rect x="389.0" y="40" width="200" height="78" rx="6" fill="#a5d8ff" fill-opacity="0.28"/>
-    <text x="396.0" y="97" class="tk" textLength="186" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Brian</text>
-    <text x="489.0" y="146" class="id" text-anchor="middle">30524</text>
+    <rect x="400.0" y="40" width="200" height="78" rx="6" fill="#a5d8ff" fill-opacity="0.28"/>
+    <text x="407.0" y="97" class="tk" textLength="186" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Brian</text>
+    <text x="500.0" y="146" class="id" text-anchor="middle">30524</text>
   </g>
   <g class="tok" style="animation-delay:1.13s">
-    <rect x="589.0" y="40" width="138" height="78" rx="6" fill="#ffc9c9" fill-opacity="0.28"/>
-    <text x="596.0" y="97" class="tk" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Ker</text>
-    <text x="658.0" y="146" class="id" text-anchor="middle">26905</text>
+    <rect x="600.0" y="40" width="138" height="78" rx="6" fill="#ffc9c9" fill-opacity="0.28"/>
+    <text x="607.0" y="97" class="tk" textLength="124" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Ker</text>
+    <text x="669.0" y="146" class="id" text-anchor="middle">26905</text>
   </g>
   <g class="tok" style="animation-delay:1.35s">
-    <rect x="727.0" y="40" width="76" height="78" rx="6" fill="#b2f2bb" fill-opacity="0.28"/>
-    <text x="734.0" y="97" class="tk" textLength="62" lengthAdjust="spacingAndGlyphs" xml:space="preserve">io</text>
-    <text x="765.0" y="146" class="id" text-anchor="middle">726</text>
+    <rect x="738.0" y="40" width="76" height="78" rx="6" fill="#b2f2bb" fill-opacity="0.28"/>
+    <text x="745.0" y="97" class="tk" textLength="62" lengthAdjust="spacingAndGlyphs" xml:space="preserve">io</text>
+    <text x="776.0" y="146" class="id" text-anchor="middle">726</text>
   </g>
   <g class="tok" style="animation-delay:1.57s">
-    <rect x="803.0" y="40" width="45" height="78" rx="6" fill="#ffec99" fill-opacity="0.28"/>
-    <text x="810.0" y="97" class="tk" textLength="31" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
-    <text x="825.5" y="146" class="id" text-anchor="middle">13</text>
+    <rect x="814.0" y="40" width="45" height="78" rx="6" fill="#ffec99" fill-opacity="0.28"/>
+    <text x="821.0" y="97" class="tk" textLength="31" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.</text>
+    <text x="836.5" y="146" class="id" text-anchor="middle">13</text>
   </g>
-  <rect x="856.0" y="52" width="14" height="56" class="cur"/>
   <text x="500" y="204" class="cap" text-anchor="middle">MACHINE LEARNING ENGINEER</text>
 </svg>
