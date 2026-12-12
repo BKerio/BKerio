@@ -25,7 +25,7 @@
 
 I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who builds LLMs from first principles, fine-tunes open models, and turns them into products people actually use, across payments, IoT and agriculture.
 
-Building something ambitious?
+Building something ambitious? let collaborate.
 
 
 <br>
