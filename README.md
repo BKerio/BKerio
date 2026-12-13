@@ -81,7 +81,7 @@ Building something ambitious? Let's collaborate.
   <img src="assets/headings/techstack-light.svg" alt="Tech Stack" height="30">
 </picture></h2>
 
-### 💻 Languages
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -89,7 +89,7 @@ Building something ambitious? Let's collaborate.
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
 
-### 🧠 Machine Learning & Deep Learning
+### Machine Learning & Deep Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
@@ -98,7 +98,7 @@ Building something ambitious? Let's collaborate.
 ![PyTorch Lightning](https://img.shields.io/badge/PyTorch_Lightning-792EE5?style=for-the-badge&logo=lightning&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-### 🤖 LLMs & Generative AI
+### LLMs & Generative AI
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![PEFT / QLoRA](https://img.shields.io/badge/PEFT_%2F_QLoRA-2E7D32?style=for-the-badge)
 ![tiktoken](https://img.shields.io/badge/tiktoken-412991?style=for-the-badge)
@@ -110,7 +110,7 @@ Building something ambitious? Let's collaborate.
 ![Gemini](https://img.shields.io/badge/Gemini_API-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Kimi](https://img.shields.io/badge/Kimi_AI-1E293B?style=for-the-badge)
 
-### 📊 Data Science & Experimentation
+### Data Science & Experimentation
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white)
@@ -121,7 +121,7 @@ Building something ambitious? Let's collaborate.
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### 🚀 Model Serving, MLOps & Compute
+### Model Serving, MLOps & Compute
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -130,7 +130,7 @@ Building something ambitious? Let's collaborate.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 
-### ☁️ Cloud Platforms
+### Cloud Platforms
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
@@ -141,7 +141,7 @@ Building something ambitious? Let's collaborate.
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 🗄️ Data Storage
+### Data Storage
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -153,7 +153,7 @@ Building something ambitious? Let's collaborate.
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### 🔌 Edge AI & IoT
+### Edge AI & IoT
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/ESP8266-000000?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
@@ -162,7 +162,7 @@ Building something ambitious? Let's collaborate.
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
 
 <details>
-<summary><b>🛠️ Full-stack, DevOps & product tools</b> (click to expand)</summary>
+<summary><b>Full-stack, DevOps & product tools</b> (click to expand)</summary>
 <br>
 
 **Backend**<br>
@@ -224,7 +224,7 @@ Building something ambitious? Let's collaborate.
   <img src="assets/headings/ghstats-light.svg" alt="GitHub Statistics" height="30">
 </picture></h2>
 
-### 📈 Contribution Activity
+### Contribution Activity
 <!-- Contribution snake animation, generated by .github/workflows/snake.yml
      onto the `output` branch. Renders once that workflow has run at least once. -->
 <p align="center">
@@ -235,7 +235,7 @@ Building something ambitious? Let's collaborate.
   </picture>
 </p>
 
-### 🔥 Coding Streak
+### Coding Streak
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=BKerio&theme=github-dark-blue&hide_border=true">
@@ -244,7 +244,7 @@ Building something ambitious? Let's collaborate.
   </picture>
 </p>
 
-### 📊 Profile Overview
+### Profile Overview
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BKerio&theme=github_dark">
@@ -253,7 +253,7 @@ Building something ambitious? Let's collaborate.
   </picture>
 </p>
 
-### 🧪 Languages & Commits
+### Languages & Commits
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BKerio&theme=github_dark">
