@@ -23,9 +23,23 @@
   <img src="assets/headings/about-light.svg" alt="About Me" height="30">
 </picture></h2> 
 
-I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who builds LLMs from first principles, fine-tunes open models, and turns them into products people actually use, across payments, IoT and agriculture.
+I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who builds LLMs from first principles, fine-tunes open models, and turns them into products people actually use, across payments, IoT, healthcare and agriculture.
 
-Building something ambitious? Let's collaborate.
+I like understanding a system all the way down. I've built GPT- and Claude-style transformers from scratch, first in PyTorch and then in pure Python with no ML framework at all, and I fine-tune open-weight models like Qwen3-4B with QLoRA on a single 16 GB GPU. Then I ship them: behind secure APIs, inside web and mobile apps, and on ESP32 devices in the field.
+
+**What I work on**
+- **LLMs from first principles:** tokenization, embeddings, self-attention, transformer blocks, quantization and training, each built and explained step by step.
+- **Fine-tuning and serving open models:** parameter-efficient fine-tuning (PEFT/QLoRA) and serving models through API-key-protected REST APIs.
+- **Applied machine learning:** brain MRI tumor classification with CNNs and transfer learning, and diabetes risk prediction pipelines that compare multiple classifiers.
+- **Products people rely on:** M-Pesa payments with the Daraja API, prepaid utility token vending, a school cafeteria POS with biometric enrollment, and a real-time emergency operations platform for Machakos County Level 5 Hospital.
+- **Edge AI and IoT:** ESP32 devices that connect sensors, payments and the cloud, from pay-to-enter access gates to farm drone apps.
+
+**Right now**
+- Machine Learning Engineer at [Millenium Solutions E.A Ltd](https://www.millenium.co.ke/), building internal platforms and client systems, including a task system with a WhatsApp bot.
+- Co-Founder of [Cognisync Solutions](https://www.cognisync.co.ke/) with [Jay Yegon](https://github.com/Jay254).
+- Writing open, hands-on guides, like my LLM architecture series and M-Pesa Daraja integration guide, so other engineers can learn the same things.
+
+Building something ambitious in AI, payments or IoT? Let's collaborate.
 
 
 <br>
