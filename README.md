@@ -25,12 +25,12 @@
 
 I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who builds LLMs from first principles, fine-tunes open models, and turns them into products people actually use, across payments, IoT, healthcare and agriculture.
 
-- **LLMs from scratch:** GPT- and Claude-style transformers built step by step in PyTorch and pure Python.
-- **Fine-tuning:** QLoRA on open models like Qwen3-4B, served through secure REST APIs.
-- **Production systems:** M-Pesa payments, prepaid utility tokens, and an emergency operations platform for Machakos County Level 5 Hospital.
-- **Edge AI & IoT:** ESP32 devices that connect sensors, payments and the cloud.
+- **Models from first principles:** GPT- and Claude-style transformers rebuilt layer by layer in PyTorch and pure Python.
+- **Big models, lean hardware:** Qwen3-4B fine-tuned with QLoRA on a single 16 GB GPU and served through secure REST APIs.
+- **Mission-critical systems:** M-Pesa payments, prepaid utility metering, and a live emergency operations platform for Machakos County Level 5 Hospital.
+- **Intelligence at the edge:** ESP32 devices that bridge sensors, payments and the cloud.
 
-Building something ambitious in AI, payments or IoT? Let's collaborate.
+Have an ambitious idea in AI, payments or IoT? Let's build it together.
 
 
 <br>
