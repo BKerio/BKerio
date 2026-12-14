@@ -27,8 +27,13 @@ I'm [Brian Kerio](https://www.briankerio.com), a Machine Learning Engineer who b
 
 - **Models from first principles:** GPT- and Claude-style transformers rebuilt layer by layer in PyTorch and pure Python.
 - **Big models, lean hardware:** Qwen3-4B fine-tuned with QLoRA on a single 16 GB GPU and served through secure REST APIs.
-- **Mission-critical systems:** M-Pesa payments, prepaid utility metering, and a live emergency operations platform for Machakos County Level 5 Hospital.
-- **Intelligence at the edge:** ESP32 devices that bridge sensors, payments and the cloud.
+- **Mission-critical systems:**
+  - **Payments:** M-Pesa integrations on the Daraja API, from STK Push and callbacks to payment-status checks, powering cashless student wallets with ZKTeco biometric enrollment.
+  - **Utilities:** prepaid metering and token vending integrated with the PrismToken API, NCBA Bank and M-Pesa.
+  - **Healthcare:** a live emergency operations center for Machakos County Level 5 Hospital, with incident dispatch, real-time ambulance GPS tracking, a responder mobile app and 3CX call integration.
+- **Intelligence at the edge:**
+  - **Pay-to-access terminals:** an ESP32 keypad and LCD unit that triggers an M-Pesa STK Push and unlocks a gate by servo once payment is verified.
+  - **Sensor-to-app pipelines:** ESP32 ultrasonic sensors streaming live readings to a Django server and a Flutter mobile app.
 
 Have an ambitious idea in AI, payments or IoT? Let's build it together.
 
