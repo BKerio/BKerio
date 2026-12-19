@@ -65,160 +65,24 @@ Have an ambitious idea in AI, payments or IoT? Let's build it together.
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/headings/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/headings/projects-light.svg">
-  <img src="assets/headings/projects-light.svg" alt="Selected Projects" height="30">
+  <img src="assets/headings/projects-light.svg" alt="Projects have done." height="30">
 </picture></h2>
 
-A selection of research, production systems and open guides. More detail on each is at [briankerio.com/projects](https://briankerio.com/projects).
-
-### Large Language Models
-
-<table>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/llm">LLM Architecture</a></b><br>
-      <sub><a href="https://github.com/BKerio/llm">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      A GPT- and Claude-style language model built from scratch in PyTorch. One notebook per component, from tokenization and self-attention through training, text generation and quantization.<br><br>
-      <code>PyTorch</code> <code>Python</code> <code>tiktoken</code> <code>Gensim</code> <code>Jupyter</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/fine-tune-Qwen-model">Dyniq-Qwen-1</a></b><br>
-      <sub><a href="https://github.com/BKerio/fine-tune-Qwen-model">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Qwen3-4B fine-tuned with QLoRA on a single 16 GB T4. Trains <b>0.81%</b> of parameters, cuts model memory from about 8 GB to <b>2.4 GB</b>, and serves the adapter through an authenticated REST API.<br><br>
-      <code>PyTorch</code> <code>Transformers</code> <code>PEFT</code> <code>QLoRA</code> <code>Flask</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/SquirrelGPT">SquirrelGPT</a></b><br>
-      <sub><a href="https://github.com/BKerio/SquirrelGPT">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      A GPT trained from scratch in under <b>100 lines</b> of pure Python, with its own autograd engine, tokenizer and optimizer. No ML frameworks.<br><br>
-      <code>Python</code> <code>Standard library only</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/Tokenization">LLM Tiktokenizer</a></b><br>
-      <sub><a href="https://github.com/BKerio/Tokenization">Source</a> &nbsp;·&nbsp; <a href="https://tiktokenization.vercel.app/">Live site</a></sub>
-    </td>
-    <td width="600" valign="top">
-      A token counter and visualizer showing how GPT, Llama, Qwen and DeepSeek models split text, with token IDs and a chat mode.<br><br>
-      <code>FastAPI</code> <code>React</code> <code>tiktoken</code> <code>Hugging Face</code>
-    </td>
-  </tr>
-</table>
-
-### Applied Machine Learning
-
-<table>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/Briantumor-classification">Brain Tumor Classification</a></b><br>
-      <sub><a href="https://github.com/BKerio/Briantumor-classification">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Classifies brain MRI scans into four categories with <b>97.56%</b> test accuracy using transfer learning on Xception. Includes a Streamlit app with saliency maps and plain-language explanations.<br><br>
-      <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>Streamlit</code> <code>Gemini API</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/Diabetes-prediction">Diabetes Risk Prediction</a></b><br>
-      <sub><a href="https://github.com/BKerio/Diabetes-prediction">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      A reproducible pipeline that trains, tunes and compares classifiers on diagnostic data, evaluated on F1, ROC-AUC and Matthews correlation.<br><br>
-      <code>scikit-learn</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code>
-    </td>
-  </tr>
-</table>
-
-### Production Platforms
-
-<table>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/Tokens">Tokenpap</a></b><br>
-      <sub><a href="https://github.com/BKerio/Tokens">Source</a> &nbsp;·&nbsp; <a href="https://api.tokenpap.com/">Live site</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Smart metering and vending for prepaid electricity and water. Payments from M-Pesa and NCBA Bank are turned into STS meter tokens delivered by SMS.<br><br>
-      <code>Fastify</code> <code>React</code> <code>PostgreSQL</code> <code>PrismToken API</code> <code>M-Pesa</code> <code>NCBA Bank</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/MACHAKOS-NMS">Machakos Emergency Operations Center</a></b><br>
-      <sub><a href="https://github.com/BKerio/MACHAKOS-NMS">Source</a> &nbsp;·&nbsp; <a href="https://eoc-mcg.brighton.co.ke">Live site</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Emergency dispatch for Machakos County Level 5 Hospital, with live ambulance tracking, a responder mobile app, bulk SMS and 3CX call integration.<br><br>
-      <code>Fastify</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Redis</code> <code>Socket.IO</code> <code>React Native</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/SmartPOS">SmartPOS (Better Fork)</a></b><br>
-      <sub><a href="https://github.com/BKerio/SmartPOS">Source</a> &nbsp;·&nbsp; <a href="https://betterfork.millenium.co.ke/">Live site</a></sub>
-    </td>
-    <td width="600" valign="top">
-      School cafeteria point of sale with prepaid student wallets, M-Pesa top-ups by parents, spending limits and fingerprint payments.<br><br>
-      <code>React</code> <code>Fastify</code> <code>Prisma</code> <code>PostgreSQL</code> <code>.NET 8</code> <code>ZKTeco SDK</code> <code>Daraja API</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/Kaziyangu">Millenium Task Coordination Platform</a></b><br>
-      <sub><a href="https://github.com/BKerio/Kaziyangu">Source</a> &nbsp;·&nbsp; <a href="https://tasks.millenium.co.ke/">Live site</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Internal operations hub for daily work logs, the sales pipeline, intern attendance and team scheduling, with a WhatsApp bot for logging tasks on the go.<br><br>
-      <code>React</code> <code>Fastify</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Socket.IO</code> <code>WhatsApp API</code>
-    </td>
-  </tr>
-</table>
-
-### Payments, IoT and Mobile
-
-<table>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/PoolPay-Automation">PoolPay Automation</a></b><br>
-      <sub><a href="https://github.com/BKerio/PoolPay-Automation">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      An ESP32 access terminal that takes a phone number and amount on a keypad, triggers an M-Pesa STK Push, and unlocks the gate once payment is confirmed.<br><br>
-      <code>ESP32</code> <code>C++</code> <code>Node.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Daraja API</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/mpesa-daraja">M-Pesa Daraja Integration Guide</a></b><br>
-      <sub><a href="https://github.com/BKerio/mpesa-daraja">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      An end-to-end guide to accepting M-Pesa payments, from credentials to callbacks and status queries, with complete reference apps in Node.js and Django.<br><br>
-      <code>Daraja API</code> <code>Node.js</code> <code>React</code> <code>MongoDB</code> <code>Django</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="250" valign="top">
-      <b><a href="https://github.com/BKerio/3D-Drones-flutter">Farmly</a></b><br>
-      <sub><a href="https://github.com/BKerio/3D-Drones-flutter">Source</a></sub>
-    </td>
-    <td width="600" valign="top">
-      Fly a 3D farm drone over Kenyan farms from a phone: pre-flight checks, auto-pilot crop scanning and pest spot-spraying. Drawn by a custom software renderer, with no game engine.<br><br>
-      <code>Flutter</code> <code>Dart</code> <code>Android</code> <code>iOS</code> <code>Web</code>
-    </td>
-  </tr>
-</table>
+| Project | Description | Tech Stack | Github/Site |
+|---|---|---|---|
+| LLMs Architecture (GPTs & Claude) | A hands-on guide to building a GPT- and Claude-like LLM from scratch in PyTorch, breaking the architecture into tokenization, embeddings, self-attention, multi-head attention, transformer blocks, quantization and training and text generation, each in its own notebook. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![tiktoken](https://img.shields.io/badge/tiktoken-412991?style=flat-square&logo=openai&logoColor=white) ![Gensim](https://img.shields.io/badge/Gensim-0C7BDC?style=flat-square) | <a href="https://github.com/BKerio/llm"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| SquirrelGPT | A GPT-style transformer built from scratch in pure Python with zero ML framework dependencies, for learning how LLMs work under the hood. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | <a href="https://github.com/BKerio/SquirrelGPT"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Dyniq-Qwen-1 | QLoRA fine-tuning of Qwen3-4B on a single 16 GB T4 GPU using UltraChat conversations, training only 0.81% of parameters into a ~130 MB LoRA adapter, served through an API-key-protected Flask REST API with a thinking-mode toggle. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging_Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![PEFT](https://img.shields.io/badge/PEFT_QLoRA-2E7D32?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen3--4B-615CED?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white) | <a href="https://github.com/BKerio/fine-tune-Qwen-model"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Brain Tumor Classification | Classifies brain MRI scans into tumor types using transfer learning and a custom CNN, with an interactive Streamlit explainability app. | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-886FBF?style=flat-square&logo=googlegemini&logoColor=white) | <a href="https://github.com/BKerio/Briantumor-classification"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Diabetes Risk Prediction | Production-style ML pipeline comparing multiple classifiers to predict diabetes risk from patient data. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-007ACC?style=flat-square&logo=matplotlib&logoColor=white) | <a href="https://github.com/BKerio/Diabetes-prediction"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| PoolPay Automation | IoT access-control terminal that unlocks a gate via keypad-entered M-Pesa payments on an ESP32. | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Daraja](https://img.shields.io/badge/Daraja_API-4CAF50?style=flat-square&logoColor=white) | <a href="https://github.com/BKerio/PoolPay-Automation"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| LLM Tiktokenizer | Your own personal online playground for Large Language Model tokenizers, supporting OpenAI GPT, Alibaba Qwen, and Meta Llama models. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Hugging_Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) | <a href="https://tiktokenization.vercel.app/"><img src="assets/website-icon.svg" alt="Website" width="44" height="44"/></a> <a href="https://github.com/BKerio/Tokenization"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Millenium Task Cordination Platform | Millenium Solutions' internal task-management system for daily work logging, a sales opportunity pipeline, intern attendance/logbook tracking, and team scheduling, with an WhatsApp bot for logging tasks on the go. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white) ![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white) | <a href="https://tasks.millenium.co.ke/"><img src="assets/website-icon.svg" alt="Website" width="44" height="44"/></a> <a href="https://github.com/BKerio/Kaziyangu"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Tokenpap | Smart metering and vending control platform for prepaid utility tokens, integrated with the PrismToken API, NCBA Bank and M-Pesa. | ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![CentOS](https://img.shields.io/badge/CentOS_10-262577?style=flat-square&logo=centos&logoColor=white) ![PrismToken](https://img.shields.io/badge/PrismToken_API-6A1B9A?style=flat-square) ![NCBA](https://img.shields.io/badge/NCBA_Bank-0B2C5F?style=flat-square) ![M-Pesa](https://img.shields.io/badge/M--Pesa-4CAF50?style=flat-square) | <a href="https://api.tokenpap.com/"><img src="assets/website-icon.svg" alt="Website" width="44" height="44"/></a> <a href="https://github.com/BKerio/Tokens"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| SmartPOS (Better Fork) | School feeding and cafeteria platform with student wallets, a cafeteria POS, inventory, finance tracking, parent M-Pesa STK Push top-ups and ZKTeco biometric fingerprint enrollment. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white) ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ZKTeco](https://img.shields.io/badge/ZKTeco_SDK-005BAC?style=flat-square) ![Daraja](https://img.shields.io/badge/Daraja_API-4CAF50?style=flat-square&logoColor=white) | <a href="https://betterfork.millenium.co.ke/"><img src="assets/website-icon.svg" alt="Website" width="44" height="44"/></a> <a href="https://github.com/BKerio/SmartPOS"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Farmly (3D Farm Drones) | Mobile app for flying a farm drone over Kenyan county farms: pick a drone in 3D, run a pre-flight check, then let the auto-pilot scan crops, spot-spray pest hotspots (fall armyworm, rusts, thrips) and land, ending with a flight report. 3D runs on a custom software renderer with no game engine. | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white) ![Web](https://img.shields.io/badge/Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![3D Rendering](https://img.shields.io/badge/3D_Software_Renderer-6A1B9A?style=flat-square) | <a href="https://github.com/BKerio/3D-Drones-flutter"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| M-Pesa Daraja Integration Guide | End-to-end guide to accepting M-Pesa payments with Safaricom's Daraja API, from Paybill vs Till and credentials to STK Push, callbacks and payment-status queries, with complete reference apps in Node.js (MERN) and Python (Django). | ![Daraja](https://img.shields.io/badge/Daraja_API-4CAF50?style=flat-square&logoColor=white) ![M-Pesa](https://img.shields.io/badge/M--Pesa_STK_Push-00A651?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) | <a href="https://github.com/BKerio/mpesa-daraja"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
+| Machakos EOC (Emergency Operations Center) | Real-time emergency operations platform for Machakos County Level 5 Hospital: incident dispatch, live ambulance GPS tracking on maps, responder mobile app with push alerts, partner portal, bulk SMS, 3CX call integration, and exportable PDF/Excel reports. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native_(Expo)-000020?style=flat-square&logo=expo&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) | <a href="https://eoc-mcg.brighton.co.ke"><img src="assets/website-icon.svg" alt="Website" width="44" height="44"/></a> <a href="https://github.com/BKerio/MACHAKOS-NMS"><img src="assets/github-icon.svg" alt="GitHub" width="44" height="44"/></a> |
 
 
 <h2><picture>
